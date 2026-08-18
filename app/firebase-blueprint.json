@@ -1,0 +1,126 @@
+{
+  "machines": {
+    "__type__": "collection",
+    "__description__": "Individual medical machines (e.g., CPAP) in the warehouse.",
+    "__schema__": {
+      "sn": "string (unique serial number)",
+      "dmNumber": "string",
+      "model": "string",
+      "category": "string",
+      "status": "string",
+      "boxId": "string (optional)",
+      "courierId": "string (optional)",
+      "operatingHours": "number",
+      "acquisitionDate": "string",
+      "cleaningStatus": "string",
+      "qcStatus": "string",
+      "conditionRating": "number",
+      "components": {
+        "carryCase": "string",
+        "powerSupply": "string",
+        "filter": "string",
+        "flowGenerator": "string",
+        "waterChamber": "string",
+        "filterCover": "string",
+        "heatingTubing": "string"
+      },
+      "qcValidatedBy": "string (optional)",
+      "auditHistory": "array of objects",
+      "imageUrl": "string (optional)",
+      "createdAt": "timestamp",
+      "updatedAt": "timestamp"
+    }
+  },
+  "boxes": {
+    "__type__": "collection",
+    "__description__": "Storage boxes holding multiple machines.",
+    "__schema__": {
+      "status": "string",
+      "location": "string",
+      "slots": "array of strings (machine serial numbers)",
+      "maxCapacity": "number",
+      "lastUpdated": "string",
+      "lastUpdatedBy": "string",
+      "tareWeightKg": "number",
+      "estWeightKg": "number",
+      "dateCreated": "string",
+      "movementLog": "array of objects",
+      "conditionHistory": "array of objects",
+      "createdAt": "timestamp",
+      "updatedAt": "timestamp"
+    }
+  },
+  "rmas": {
+    "__type__": "collection",
+    "__description__": "Return Merchandise Authorizations for defective machines.",
+    "__schema__": {
+      "sn": "string",
+      "manufacturer": "string",
+      "defectReported": "string",
+      "trackingNumber": "string",
+      "status": "string",
+      "dateCreated": "string",
+      "notes": "string (optional)",
+      "createdAt": "timestamp",
+      "updatedAt": "timestamp"
+    }
+  },
+  "patientReplacements": {
+    "__type__": "collection",
+    "__description__": "Patient replacement records.",
+    "__schema__": {
+      "patientName": "string",
+      "patientCaseId": "string",
+      "originalSN": "string",
+      "replacementSN": "string",
+      "description": "string",
+      "trackingNumber": "string",
+      "status": "string",
+      "requestDate": "string",
+      "createdAt": "timestamp",
+      "updatedAt": "timestamp"
+    }
+  },
+  "courierTransfers": {
+    "__type__": "collection",
+    "__description__": "Transfers of boxes to couriers.",
+    "__schema__": {
+      "courierName": "string",
+      "scheduledDate": "string",
+      "status": "string",
+      "boxIds": "array of strings",
+      "totalCapacityMax": "number",
+      "routeHub": "string",
+      "createdAt": "timestamp",
+      "updatedAt": "timestamp"
+    }
+  },
+  "salesOrders": {
+    "__type__": "collection",
+    "__description__": "Sales orders for machines.",
+    "__schema__": {
+      "patientName": "string",
+      "machineSN": "string",
+      "model": "string",
+      "orderDate": "string",
+      "status": "string",
+      "shippingAddress": "string",
+      "doctorName": "string",
+      "createdAt": "timestamp",
+      "updatedAt": "timestamp"
+    }
+  },
+  "activities": {
+    "__type__": "collection",
+    "__description__": "Audit trail of all warehouse activities.",
+    "__schema__": {
+      "serialOrId": "string",
+      "event": "string",
+      "location": "string",
+      "user": "string",
+      "time": "string",
+      "statusType": "string",
+      "createdAt": "timestamp"
+    }
+  }
+}

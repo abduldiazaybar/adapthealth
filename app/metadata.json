@@ -1,0 +1,10 @@
+{
+  "name": "Remix AdaptHealth Warehouse Operations Dashboard",
+  "description": "High-density enterprise logistics dashboard for CPAP/BiPAP medical machine lifecycle, barcode scanning, cleaning protocols, QC sign-off, box tracking, warranty RMAs, courier transfers, and thermal label printing.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

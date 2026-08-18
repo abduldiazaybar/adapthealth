@@ -1,0 +1,9 @@
+node_modules/
+.playwright/
+.playwright-deps/
+.chromium-profile-probe/
+app/.playwright/
+app/.playwright-deps/
+app/node_modules/
+dist/
+.env
